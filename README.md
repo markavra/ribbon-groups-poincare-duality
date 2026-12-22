@@ -1,5 +1,7 @@
 # Ribbon groups and Poincare duality
 
+**Ivanov N.V** · [Authorship and AI assistance](AUTHORS.md)
+
 ![Status: research note](https://img.shields.io/badge/status-research--note-orange)
 ![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-4b32c3)
 ![Mathlib](https://img.shields.io/badge/Mathlib-pinned-4b32c3)

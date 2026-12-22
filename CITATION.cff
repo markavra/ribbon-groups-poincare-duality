@@ -3,15 +3,14 @@ title: "Ribbon groups and Poincare duality"
 message: "Please cite the repository version and commit used."
 type: software
 authors:
-  - family-names: "Markavra"
-    given-names: "Mark"
-  - name: "OpenAI Codex"
-    website: "https://openai.com/codex/"
+  - family-names: "Ivanov"
+    given-names: "N.V"
 repository-code: "https://github.com/markavra/ribbon-groups-poincare-duality"
 abstract: >-
   Research note and Lean 4 formalization of an algebraic route related to the
   Friedl-Teichner conjecture on ribbon groups. The algebraic core is
   machine-checked while the topological application remains in progress.
+  Ivanov N.V directed the project with assistance from OpenAI Codex.
 keywords:
   - ribbon groups
   - Poincare duality
