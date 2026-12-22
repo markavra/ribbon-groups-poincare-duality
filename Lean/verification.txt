@@ -1,0 +1,46 @@
+ℹ [3201/3337] Replayed Ribbon.KernelModule
+info: Ribbon/KernelModule.lean:78:0: 'Ribbon.kernel_span_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3273/3337] Replayed Ribbon.DegreeTwo
+info: Ribbon/DegreeTwo.lean:59:0: 'Ribbon.degree_two_dual_of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3275/3337] Replayed Ribbon.Indicable
+info: Ribbon/Indicable.lean:107:0: 'Ribbon.matrixConservative_of_indicable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon/Indicable.lean:108:0: 'Ribbon.dual_vanishes_of_indicable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon/Indicable.lean:109:0: 'Ribbon.both_duals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3277/3337] Replayed Ribbon.CentralKernel
+info: Ribbon/CentralKernel.lean:89:0: 'Ribbon.kernel_eq_one_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3279/3337] Replayed Ribbon.KernelVanishing
+info: Ribbon/KernelVanishing.lean:102:0: 'Ribbon.kernel_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3287/3337] Replayed Ribbon.Tree
+info: Ribbon/Tree.lean:149:0: 'Ribbon.tree_kernel_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3289/3337] Replayed Ribbon.Crossed
+info: Ribbon/Crossed.lean:93:0: 'Ribbon.tree_degree_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon/Crossed.lean:94:0: 'Ribbon.tree_cocycle_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3291/3337] Replayed Ribbon.Abelian
+info: Ribbon/Abelian.lean:98:0: 'Ribbon.tree_abelianization_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon/Abelian.lean:99:0: 'Ribbon.tree_cocycle_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4084/4112] Replayed Ribbon.SplitInjection
+info: Ribbon/SplitInjection.lean:157:0: 'Ribbon.injective_of_additive_split_coinvariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4086/4112] Replayed Ribbon.Integral
+info: Ribbon/Integral.lean:89:0: 'Ribbon.Asphericity.integral_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4106/4112] Replayed Ribbon.Duality
+info: Ribbon/Duality.lean:155:0: 'Ribbon.relative_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4108/4112] Replayed Ribbon.Application
+info: Ribbon/Application.lean:71:0: 'Ribbon.relative_vanishing_iff_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4110/4112] Built Ribbon (8.1s)
+info: Ribbon.lean:16:0: Axiom audit passed for 159 declarations in 21 Ribbon modules.
+info: Ribbon.lean:33:0: 'Ribbon.matrixConservative_of_indicable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:34:0: 'Ribbon.dual_vanishes_of_indicable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:35:0: 'Ribbon.both_duals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:36:0: 'Ribbon.relative_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:37:0: 'Ribbon.relative_vanishing_iff_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:38:0: 'Ribbon.Asphericity.contract_low_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:39:0: 'Ribbon.Asphericity.acyclic_from_degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:40:0: 'Ribbon.injective_of_additive_split_coinvariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:41:0: 'Ribbon.Asphericity.ordinary_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:42:0: 'Ribbon.Asphericity.integral_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:46:0: 'Ribbon.TreePresentation.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:47:0: 'Ribbon.tree_kernel_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:48:0: 'Ribbon.tree_abelianization_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:49:0: 'Ribbon.tree_cocycle_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Ribbon.lean:50:0: 'Ribbon.tree_cocycle_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4112 jobs).

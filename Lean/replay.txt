@@ -1,0 +1,4 @@
+leanchecker --verbose Ribbon.<Module>
+Earlier pass, unchanged compiled modules: Application, Asphericity, Conservativity, DegreeTwo, Descent, Duality, Expand, Fibers, Height, Indicable, Integral, Moments, SplitInjection
+Additional replay confirmed in this run: Abelian, Application, Asphericity, CentralKernel, Conservativity, Crossed, DegreeTwo, Descent
+Combined: 16 out of 21 modules. This is supplementary to the full lake build.
